@@ -1,6 +1,6 @@
 # CoWork API - Sistema de Reservas de Salas
 
-## Datos del Alumno
+## Datos del Alumno: DAVID EMERSON GUTIERREZ AROTINCO
 - **Institución**: TECSUP
 - **Curso**: Código · NIVEL 2 - Examen Práctico
 - **Tema**: Spring Boot Core · Arquitectura Backend · Spring MVC · Manejo de Requests · JSON y Jackson
